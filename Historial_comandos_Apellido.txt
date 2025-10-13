@@ -1,0 +1,81 @@
+vagrant global- status
+vagrant global -status
+ssh-keygen -t ed25519
+cat 
+cat /hoom/mia/ssh./id_ed25219.pub
+cat /home/mia/ssh./id_ed25519.pub
+pwd
+ls ~/.ssh/id_ed25519.pub
+git@github.com:miag53308-sudo/TP1_AySo_mia_gonzalez.git
+cd
+cd ~
+mkdir repogit
+cd repogit
+git@github.com:miag53308-sudo/TP1_AySo_mia_gonzalez.git
+git@github.com:miag53308-sudo/TP1_AySo_Mia_Gonzalez.git
+git@github.com:miag53308-sudo/TP1_AySo_mia_gonzalez.git
+ls -l
+ls
+cd repogit
+ls
+ls -l
+grep "model name" /proc/cpuinfo | head -n1 >>
+datos_usuarios.txt
+cat datos_usuarios.txt
+cat datos_usuario.txt
+ls 
+ls -l
+cat datos_usuarios.txt
+grep home_url /etc/os-release >
+datos_url.txt 
+cat dato_usuario.txt
+ls
+cat datos_usuario.txt
+pwd
+grep home_url /etc/os-release >
+datos_url.txt 
+grep "model name" /proc/cpuinfo | head -n1 >>
+grep "model name" /proc/cpuinfo | head -n1 >> datos_uusuarios.txt
+ls
+cat datos_uusuarios.txt
+cat <<EOF >> README.md
+Alumno: Mia
+División: 113
+Turno:Mañana
+EOF
+
+git add README.md datos_usuarios.txt
+cat READIME.md
+cat README.md
+git add README.md datos_usuarios.txt
+ls -a
+git init
+git add README.md datos_usuarios.txt
+git add README.md datos_uusuarios.txt
+git commit -m "ADD: Añadiendo Readme y datos de usuario
+git push
+git commit -m "ADD: Añadiendo Readme y datos de usuario"
+git push -u origin master
+git commit -m "ADD: Añadiendo Readme y datos de usuario"
+git push
+git remote add origingit@github.com:miag53308-sudo/TP1_AySo_mia_gonzalez.git
+git remote add origin git@github.com:miag53308-sudo/TP1_AySo_mia_gonzalez.git
+git push -u origin master
+grep "model name" /proc/cpuinfo | head -n1 >>
+datos_usuarios.txt
+grep "model name"/proc/cpuinfo|head-n1>>datos_usuarios.txt
+grep "model name" /proc/cpuinfo | head -n1 
+grep "model name"/proc/cpuinfo|head-n1>>datos_usuarios.txt
+grep "model name" /proc/cpuinfo | head -n1 >> datos_usuarios.txt
+cd datos_usuarios.txt
+cd datos_uusuarios.txt
+cd [200~datos_uusuarios.txt
+cd datos_uusuarios.txt
+mkdir -p materia1/uni1 materia1/uni2 materia1/uni3 materia2/uni1 materia2/uni2 materia2/uni3
+ls -R
+git status
+git add.
+git add .
+git commit -m "feat: crear una estructura de directorios (materia1 y materia2)"
+git push origin master
+history -a
